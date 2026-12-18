@@ -6,7 +6,7 @@
 
 **让 MacBook 合盖黑屏，继续下载、渲染和接受远程连接。**
 
-开盖恢复原亮度，拔电默认暂停，不占用 Caps Lock 灯。<br>
+开盖恢复原亮度，拔电默认暂停。<br>
 Apple 芯片 MacBook · macOS 13 及以上 · 中文菜单栏工具
 
 **[下载息幕 1.3.0（Apple 芯片）](https://github.com/BYtheway1112/dimlid/releases/download/v1.3.0/DimLid-1.3.0-arm64.zip)**　·　[安装与授权](#安装与授权)　·　[从源码构建](#从源码构建)　·　[版本记录](https://github.com/BYtheway1112/dimlid/releases)
