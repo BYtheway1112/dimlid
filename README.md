@@ -13,7 +13,7 @@ Apple 芯片 MacBook · macOS 13 及以上 · 中文菜单栏工具
 
 </div>
 
-[![合盖后内屏亮度降到 0%，Mac 继续工作。右侧菜单的绿色圆点表示防休眠已开启。](./docs/images/cover.png)](./docs/images/menu.png)
+[![合盖后内屏亮度降到 0%，Mac 继续工作。右侧菜单的绿色圆点表示防休眠已开启。](./docs/images/cover-light.png)](./docs/images/menu.png)
 
 <p align="center"><sub>点击图片查看实机菜单。绿点表示防休眠已开启，橙点提示暂停或异常，具体原因写在下一行。</sub></p>
 
