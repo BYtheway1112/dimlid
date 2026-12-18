@@ -97,8 +97,6 @@ open build
 
 将生成的 `DimLid.app` 移到「应用程序」，在仓库根目录完成[安装与授权](#安装与授权)的第 2、3 步。构建与测试都不会安装系统规则。测试覆盖供电、定时、偏好和 MCP 参数，硬件合盖与远控需在目标设备验证。
 
-## 隐私与许可
+## 隐私说明
 
 息幕无需账号，不含遥测或联网更新。偏好存于本机。运行期间会在 `~/Library/Application Support/LidAwake/` 保存恢复亮度、休眠和静音所需的状态。菜单应用开启同一登录会话内的本地消息端口，其他本地进程也可以调用。MCP 需要手动接入客户端。第三方 AI 和远控软件各自处理其数据。
-
-灵感来自 [TurnIntoServer](https://github.com/QianYushi/turnintoserver) 和 [Capsomnia](https://github.com/fuji-mak/Capsomnia)。息幕使用 Swift 和 AppKit 实现，采用 [MIT 许可](./LICENSE)。
