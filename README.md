@@ -9,7 +9,7 @@
 开盖恢复原亮度，拔电默认暂停。<br>
 Apple 芯片 MacBook · macOS 13 及以上 · 中文菜单栏工具
 
-**[下载息幕 1.3.0（Apple 芯片）](https://github.com/BYtheway1112/dimlid/releases/download/v1.3.0/DimLid-1.3.0-arm64.zip)**　·　[安装与授权](#安装与授权)　·　[从源码构建](#从源码构建)　·　[版本记录](https://github.com/BYtheway1112/dimlid/releases)
+**[下载息幕 1.3.0（Apple 芯片）](https://github.com/BYtheway1112/dimlid/releases/download/v1.3.0/DimLid-1.3.0-arm64.zip)**　·　[Windows 版](./docs/windows.md)　·　[安装与授权](#安装与授权)　·　[从源码构建](#从源码构建)　·　[版本记录](https://github.com/BYtheway1112/dimlid/releases)
 
 </div>
 
@@ -27,6 +27,12 @@ Apple 芯片 MacBook · macOS 13 及以上 · 中文菜单栏工具
 | 临时拔掉电源换个位置 | 默认拔电暂停，接回恢复。确实需要时可勾选 **使用电池时保持唤醒**。 |
 
 合盖时，息幕尝试将**内建屏幕亮度降到 0**，保留远程桌面所需的显示会话。它不会主动关闭外接屏。远程连接还取决于网络、远控软件权限和登录状态。息幕不会代替你解锁 Mac。
+
+## Windows 版
+
+Windows 版提供托盘防休眠和自动熄屏功能，支持预设时间、自定义分钟数、跟随系统和保持屏幕常亮。它面向 Windows x64 台式机和笔记本，不处理 Mac 的合盖逻辑。
+
+[查看 Windows 安装说明](./docs/windows.md) · [下载 Windows 0.2.3](https://github.com/BYtheway1112/dimlid/releases/tag/windows-v0.2.3)
 
 > [!WARNING]
 > 合盖运行时请把 Mac 放在通风的硬质桌面上。装包前请关闭防休眠，确认电脑已睡眠或关机。电池模式会增加耗电。

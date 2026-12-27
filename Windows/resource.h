@@ -1,0 +1,2 @@
+#define IDD_TIMEOUT 101
+#define IDC_MINUTES 1001
