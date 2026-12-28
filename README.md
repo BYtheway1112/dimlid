@@ -290,3 +290,7 @@ zig cc -target x86_64-windows-gnu -Os -s \
   -luser32 -lgdi32 -lshell32 -ladvapi32 -ldwmapi \
   -o DimLid.exe
 ```
+
+## 许可证
+
+本项目采用 [MIT License](./LICENSE)。
