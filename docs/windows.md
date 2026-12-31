@@ -15,7 +15,7 @@ Windows 版不包含 Mac 的合盖处理。台式机可以使用防休眠和自�
 
 ## 安装
 
-1. 下载对应 Release 中的 `DimLid-0.2.6-windows-x64.zip`。
+1. 下载对应 Release 中的 `DimLid-0.2.6-windows-x64-release.zip`。
 2. 解压到一个你有权限访问的文件夹。
 3. 双击 `DimLid.exe`。
 4. 从任务栏右下角的隐藏图标区域打开息幕菜单。

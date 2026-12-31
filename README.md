@@ -4,7 +4,7 @@
 
 <h1>息幕 · DimLid</h1>
 
-<p><strong>让电脑安心在后台把活干完，不息屏睡死，也不必一直亮着屏幕。</strong></p>
+<p><strong>让电脑安心在后台把活干完：不自动休眠中断，也不必一直亮着屏幕。</strong></p>
 
 <p>
   <strong>macOS（Apple 芯片）</strong>：合盖后将内建屏幕亮度降到 0，继续下载、渲染与远程连接，开盖自动恢复亮度。<br>
@@ -14,7 +14,7 @@
 <p>
   <a href="https://github.com/BYtheway1112/dimlid/releases/download/v1.3.0/DimLid-1.3.0-arm64.zip"><strong>下载 macOS 版（v1.3.0 · Apple 芯片）</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/BYtheway1112/dimlid/releases/tag/windows-v0.2.6"><strong>下载 Windows 版（v0.2.6 · x64）</strong></a>
+  <a href="https://github.com/BYtheway1112/dimlid/releases/tag/windows-v0.2.6"><strong>前往 Windows 版 Release（v0.2.6 · x64）</strong></a>
 </p>
 
 <p>
@@ -31,7 +31,7 @@
 
 [![macOS 合盖后内屏亮度降到 0%，Mac 继续工作；右侧菜单栏绿点表示防休眠已开启。](./docs/images/cover-light.png)](./docs/images/menu.png)
 
-<p align="center"><sub>点击预览图查看 macOS 实机菜单。绿点表示防休眠已开启，橙点提示暂停或异常状态。</sub></p>
+<p align="center"><sub>上图为 macOS 实机预览，点击查看菜单详情。绿点表示防休眠已开启，橙点表示暂停或异常。Windows 版使用独立的系统托盘面板，见下方说明。</sub></p>
 
 ---
 
@@ -71,19 +71,21 @@
 - **零侵入免权限**：绿色单文件运行，不需要安装系统服务，也不需要管理员权限。
 
 > [!IMPORTANT]
-> **平台边界说明**：Windows 版面向 x64 台式机与笔记本提供托盘防休眠和自动熄屏，**不支持 Mac 的合盖黑屏逻辑**。Windows 笔记本合盖后的行为仍由 Windows 系统电源设置决定。
+> **平台边界说明**：Windows 版面向 x64 台式机与笔记本提供托盘防休眠、自动熄屏和立即熄屏，**不包含 macOS 的合盖黑屏逻辑，也不提供「立即睡眠」功能**。Windows 笔记本合盖后的行为仍由 Windows 系统电源设置决定。
 
 | 能力对比 | macOS 版（Apple 芯片） | Windows 版（x64） |
 | --- | :---: | :---: |
 | 防止系统自动睡眠 | 支持 | 支持 |
 | 合盖后内屏亮度降到 0 并继续运行 | 支持 | 不支持（由 Windows 电源设置决定） |
 | 开盖自动恢复亮度 | 支持 | 不适用 |
-| 供电策略（接电保活 / 拔电默认暂停 / 可选电池模式） | 支持 | — |
-| 立即熄屏 / 自动静音 / 定时结束 | 支持 | — |
+| 供电策略（接电保活 / 拔电默认暂停 / 可选电池模式） | 支持 | 不适用 |
+| 立即熄屏 | 支持 | 支持 |
+| 自动静音 / 定时结束 | 支持 | 不支持 |
 | 自动熄屏（15m / 30m / 1h / 3h / 自定义 / 跟随系统 / 常亮） | — | 支持 |
-| 登录时打开 | 支持 | — |
-| 浅色与深色紧凑托盘面板 | — | 支持 |
-| 权限要求 | 首次需运行 `permissions.sh` 授权 | 无需管理员权限，无需安装服务 |
+| 登录 / 开机时打开 | 支持 | 支持（当前账户） |
+| 浅色与深色紧凑托盘面板 | 不适用 | 支持 |
+| 本地 MCP 控制 | 支持（可选） | 不支持 |
+| 权限与签名 | 需运行 `permissions.sh`；未经 Apple 公证 | 无需管理员权限、无需安装服务；无开发者代码签名 |
 
 ---
 
@@ -172,14 +174,14 @@ macOS 的合盖防休眠需要调用系统睡眠开关命令。`permissions.sh` 
 ### Windows 版（x64）
 
 - **系统要求**：Windows 10 或 Windows 11（x64）。
-- **下载地址**：[Windows v0.2.6 Release 页面](https://github.com/BYtheway1112/dimlid/releases/tag/windows-v0.2.6)（下载其中的 `DimLid-0.2.6-windows-x64.zip`）
+- **下载地址**：[Windows v0.2.6 Release 页面](https://github.com/BYtheway1112/dimlid/releases/tag/windows-v0.2.6)（下载其中的 `DimLid-0.2.6-windows-x64-release.zip`）
 
 > [!NOTE]
 > **安全提示**：Windows 版目前没有开发者代码签名，首次运行时 Windows 可能弹出未知来源提示。建议先核对 Release 页面提供的 SHA-256 校验值，确认无误后再运行。
 
 **安装步骤：**
 
-1. 从 Release 页面下载 `DimLid-0.2.6-windows-x64.zip`。
+1. 从 Release 页面下载 `DimLid-0.2.6-windows-x64-release.zip`。
 2. 解压到任意你有读写权限的文件夹。
 3. 双击 `DimLid.exe` 即可运行，无需安装系统服务，也不需要管理员权限。
 4. 在任务栏右下角的托盘区域（或隐藏图标区）点击息幕图标开始使用。
@@ -211,7 +213,7 @@ pmset -g | grep SleepDisabled
 </details>
 
 <details>
-<summary><b>定时结束、拔电暂停与「立即睡眠」是如何配合的？</b></summary>
+<summary><b>macOS 的定时结束、拔电暂停与「立即睡眠」是如何配合的？</b></summary>
 
 - 定时结束按实际截止时间计算，期间拔电暂停不会顺延倒计时。
 - 选择「立即睡眠」后，再次唤醒时应用会根据当前供电状态与剩余定时决定是否继续保持唤醒。
@@ -276,7 +278,6 @@ macOS 版内置了可选的本地 MCP 服务能力，允许你信任的本地 AI
 ```sh
 git clone https://github.com/BYtheway1112/dimlid.git
 cd dimlid
-./Tests/run.sh
 ./build.sh
 open build
 ```
