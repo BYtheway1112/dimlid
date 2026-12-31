@@ -14,7 +14,7 @@
 <p>
   <a href="https://github.com/BYtheway1112/dimlid/releases/download/v1.3.0/DimLid-1.3.0-arm64.zip"><strong>下载 macOS 版（v1.3.0 · Apple 芯片）</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/BYtheway1112/dimlid/releases/tag/windows-v0.2.3"><strong>下载 Windows 版（v0.2.3 · x64）</strong></a>
+  <a href="https://github.com/BYtheway1112/dimlid/releases/tag/windows-v0.2.6"><strong>下载 Windows 版（v0.2.6 · x64）</strong></a>
 </p>
 
 <p>
@@ -65,6 +65,8 @@
 - **托盘防休眠**：常驻任务栏托盘，一键阻止 Windows 自动睡眠；关闭后立即恢复 Windows 原有的睡眠与显示器设置。
 - **自动熄屏控制**：支持 **15 分钟、30 分钟、1 小时、3 小时** 预设时长，也支持 **自定义分钟数**。
 - **灵活的屏幕策略**：支持 **跟随系统**（使用 Windows 当前息屏设置）或 **保持屏幕常亮**（保持防休眠的同时让屏幕持续亮起）。
+- **电源快捷操作**：可立即熄灭显示器，同时保持电脑和后台任务继续运行。
+- **开机自启动**：可让息幕在当前 Windows 账户登录时自动启动，并沿用上次设置。
 - **浅色 / 深色紧凑托盘面板**：随系统主题呈现简洁的浅色或深色菜单面板，点开即用。
 - **零侵入免权限**：绿色单文件运行，不需要安装系统服务，也不需要管理员权限。
 
@@ -123,7 +125,9 @@
 1. **打开托盘面板**：双击运行 `DimLid.exe` 后，在任务栏右下角系统托盘（或隐藏图标区域）找到息幕图标并点击。
 2. **开启防休眠**：打开面板第一行的 **防休眠** 开关，阻止 Windows 自动睡眠。
 3. **选择屏幕行为**：在 **自动熄屏** 中选择预设时长（15 分钟、30 分钟、1 小时、3 小时）、输入 **自定义分钟数**，或切换为 **跟随系统** / **保持屏幕常亮**。
-4. **恢复默认**：关闭防休眠开关后，Windows 原有的睡眠与显示器关闭策略会立即恢复接管。
+4. **使用快捷操作**：需要时选择 **立即熄屏**。电脑和后台任务继续运行，显示器可以按键盘或鼠标活动重新点亮。
+5. **设置自动启动**：打开 **开机自启动**，息幕会在当前账户登录时自动运行。
+6. **恢复默认**：关闭防休眠开关后，Windows 原有的睡眠与显示器关闭策略会立即恢复接管。
 
 更多细节可参阅 [Windows 详细说明](./docs/windows.md)。
 
@@ -168,14 +172,14 @@ macOS 的合盖防休眠需要调用系统睡眠开关命令。`permissions.sh` 
 ### Windows 版（x64）
 
 - **系统要求**：Windows 10 或 Windows 11（x64）。
-- **下载地址**：[Windows v0.2.3 Release 页面](https://github.com/BYtheway1112/dimlid/releases/tag/windows-v0.2.3)（下载其中的 `DimLid-0.2.3-windows-x64.zip`）
+- **下载地址**：[Windows v0.2.6 Release 页面](https://github.com/BYtheway1112/dimlid/releases/tag/windows-v0.2.6)（下载其中的 `DimLid-0.2.6-windows-x64.zip`）
 
 > [!NOTE]
 > **安全提示**：Windows 版目前没有开发者代码签名，首次运行时 Windows 可能弹出未知来源提示。建议先核对 Release 页面提供的 SHA-256 校验值，确认无误后再运行。
 
 **安装步骤：**
 
-1. 从 Release 页面下载 `DimLid-0.2.3-windows-x64.zip`。
+1. 从 Release 页面下载 `DimLid-0.2.6-windows-x64.zip`。
 2. 解压到任意你有读写权限的文件夹。
 3. 双击 `DimLid.exe` 即可运行，无需安装系统服务，也不需要管理员权限。
 4. 在任务栏右下角的托盘区域（或隐藏图标区）点击息幕图标开始使用。
